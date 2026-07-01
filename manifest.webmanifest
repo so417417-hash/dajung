@@ -1,0 +1,9 @@
+{
+  "name": "국어 시험범위 핵심정리",
+  "short_name": "국어 Final",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7f2",
+  "theme_color": "#2f6f4e",
+  "icons": []
+}
